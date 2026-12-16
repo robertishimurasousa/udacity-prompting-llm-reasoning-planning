@@ -1,0 +1,21 @@
+{
+  "name": "Udacity • Prompting for Effective LLM Reasoning and Planning",
+  "dockerComposeFile": "compose.yaml",
+  "service": "prompting-llm-reasoning-planning",
+  "runServices": ["prompting-llm-reasoning-planning"],
+  "shutdownAction": "none",
+  "workspaceFolder": "/workspaces/udacity-prompting-llm-reasoning-planning",
+  "remoteEnv": {
+    "VIRTUAL_ENV": "/home/vscode/.venvs/prompting-llm-reasoning-planning",
+    "PATH": "/home/vscode/.venvs/prompting-llm-reasoning-planning/bin:${containerEnv:PATH}"
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "python.defaultInterpreterPath": "/home/vscode/.venvs/prompting-llm-reasoning-planning/bin/python"
+      }
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "waitFor": "postCreateCommand"
+}
